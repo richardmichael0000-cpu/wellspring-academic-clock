@@ -133,7 +133,7 @@ dialog input,dialog select{width:100%;box-sizing:border-box}
    Holidays cover every day in the range. Other ranges skip weekends
    and holidays. One-day items show on whatever day they fall.
    ===================================================================== */
-const UPDATED = '11 Dec 2026';
+const UPDATED = '16 Dec 2026';
 const SCHOOL = [
   ['2026-08-01', null, 'Parent and student orientation', 'event'],
   ['2026-08-03', null, 'Students return', 'event'],
@@ -182,13 +182,18 @@ const SCHOOL = [
   ['2027-01-01', '2027-01-03', 'New Year holiday', 'holiday'],
   ['2027-01-04', null, 'Students return', 'event'],
   ['2027-01-08', null, 'Semester I reports returned', 'deadline', 'Semester I reports and test files returned.'],
-  ['2027-01-16', null, 'Open Day', 'event'],
-  ['2027-01-22', null, 'Spring Festival', 'event', 'Elementary and Grade 6 students only.'],
+  ['2027-01-16', null, 'Open Day', 'event', 'Elementary and Middle School Open Day (Saturday). The Skills team runs the Middle School workshop.'],
+  ['2027-01-22', null, 'Spring Festival', 'event', 'Elementary and Grade 6 students only. Run by the Event team with the Grade 6 homeroom team.'],
+  ['2027-01-22', null, 'Parents Association meeting (Semester I review)', 'event'],
   ['2027-02-01', '2027-02-13', 'Lunar New Year holiday', 'holiday'],
   ['2027-02-15', null, 'Students return', 'event'],
+  ['2027-03-05', null, 'Summer School 2027 launch', 'event', 'Board of Education and Admissions. The school calendar also lists 12 Mar beside this item.'],
+  ['2027-03-05', null, 'March SAT exam', 'event', 'Listed on the Middle School calendar for 5–6 Mar, with no further details.'],
+  ['2027-03-06', null, 'March SAT exam', 'event', 'Listed on the Middle School calendar for 5–6 Mar, with no further details.'],
   ['2027-03-08', '2027-03-19', 'Mid-semester II exams', 'exam'],
-  ['2027-03-13', null, 'Open Day', 'event', 'English team and International Department involved.'],
-  ['2027-03-22', '2027-03-31', 'Grade 9 yearbook photos / sports', 'event'],
+  ['2027-03-08', null, "Music Space (Women's Day)", 'event', 'Homeroom team with the music team. Possible class disruption. Same day the mid-semester II exams begin.'],
+  ['2027-03-13', null, 'Open Day', 'event', 'Saturday. Viet Linh coordinates with the English team and the International Department, following the Elementary format.'],
+  ['2027-03-22', '2027-03-31', 'Yearbook photos and sports tournaments', 'event', 'Yearbook photos for the graduating grades (5, 9 and 12), run by Marcom with the Grade 9 homeroom team. Sports tournaments run by the Middle School sports team.'],
   ['2027-03-29', '2027-04-09', 'MAP testing', 'map'],
   ['2027-03-30', null, 'Mid-semester II reports returned', 'deadline', 'Mid-semester II reports and test files returned.'],
   ['2027-04-10', null, 'Insight Day / WINNOVATOR final', 'event'],
@@ -196,11 +201,14 @@ const SCHOOL = [
   ['2027-04-30', null, 'Reunification Day', 'holiday'],
   ['2027-05-01', null, 'International Labour Day', 'holiday'],
   ['2027-05-04', '2027-05-15', 'Semester II exams', 'exam'],
-  ['2027-05-17', '2027-05-21', 'WISers Explore', 'event', 'End-of-year out-of-class activity (film outing).'],
-  ['2027-05-25', null, 'Honour and closing ceremony', 'event'],
+  ['2027-05-17', '2027-05-21', 'WISers Explore', 'event', 'End-of-year out-of-class activity (film outing), run by Hoang Ha with the homeroom teachers.'],
+  ['2027-05-25', null, 'Honour and closing ceremony', 'event', 'Morning.'],
+  ['2027-05-25', null, 'Parents Association year-end meeting', 'event', 'Afternoon. Run by Admissions.'],
   ['2027-05-27', null, 'Grade 9 graduation and parent meeting', 'event', 'Graduation in the afternoon; parent meeting 16:30–18:00.'],
   ['2027-05-29', null, 'Closing ceremony for teachers and staff', 'event'],
-  ['2027-05-29', null, 'Student summer holiday begins', 'holiday']
+  ['2027-05-29', null, 'Student summer holiday begins', 'holiday'],
+  ['2027-06-07', null, 'Summer Camp 2027 opens', 'event'],
+  ['2027-07-09', null, 'Summer Camp 2027 closes', 'event', 'The school calendar labels this "Summer Camp 2026", which looks like a leftover from last year.']
 ];
 const LAST_TEACHING_WEEK = '2027-05-24';
 
@@ -228,7 +236,7 @@ const COURSES = [
 /* ===================================================================== */
 
 const START = new Date(2026, 7, 3);
-const MONTHS = [[2026,7],[2026,8],[2026,9],[2026,10],[2026,11],[2027,0],[2027,1],[2027,2],[2027,3],[2027,4]];
+const MONTHS = [[2026,7],[2026,8],[2026,9],[2026,10],[2026,11],[2027,0],[2027,1],[2027,2],[2027,3],[2027,4],[2027,5],[2027,6]];
 const NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 const DAYS = ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'];
 const KEY = 'wellspringAcademicClock2627.myItems';
